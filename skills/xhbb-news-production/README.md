@@ -2,7 +2,9 @@
 
 将真实新闻短讯制作流程整理为可复用的 Codex Skill。完整流程见 [SKILL.md](SKILL.md)，项目背景与验证记录见[作品集案例](../../projects/xhbb-news-production.md)。
 
-当前包含流程规则、模板读取、任务初始化及时间表检查。配音合成、剪映工程写入/重新打开、PSD文字写回尚未完成端到端验证。
+当前版本为 **1.0.5**。2026-12-02首条试用稿已完成网站配音、可编辑剪映工程及横竖PSD交付，并获用户验收。公开包包含最新流程规则、模板读取、任务初始化及时间表检查；本机试用的工程生成、PSD改写和配音调用脚本尚未封装为公开通用入口。
+
+验收后由用户按[出片前手动收尾](references/manual-finishing.md)完成细节调整、声音处理（按需去除不需要的人声与原配乐）、添加音乐、马赛克及导出。
 
 ## 安装
 
@@ -41,6 +43,9 @@ python scripts/validate_plan.py "任务目录/job.json"
 - `agents/openai.yaml`：名称、默认提示词和隐式调用设置。
 - `references/production.md`：任务记录结构、分阶段制作与验收细节。
 - `references/local-environment.md`：已验证的模板参数与软件兼容边界。
+- `references/manual-finishing.md`：验收后由用户完成的手动后期与导出步骤。
+- `references/manual-finishing.md`：验收后由用户完成的手动后期与导出步骤。
+- `references/manual-finishing.md`：验收后由用户完成的手动后期与导出步骤。
 - `scripts/`：三个可独立运行的辅助脚本。
 
 公开版本已将本机路径改成配置说明；本机安装版可继续保留自己的路径设置。本目录不包含服务凭据，不提供未经验证的剪映加密草稿写入器。

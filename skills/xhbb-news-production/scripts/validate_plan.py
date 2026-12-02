@@ -51,7 +51,7 @@ def validate(job, base, final=False):
         check(path_exists(item.get('audio_file')), f'speech[{i}]: missing audio file')
     exps = job.get('explanations', [])
     if exps or final:
-        check(4 <= len(exps) <= 6, '4–6 explanation paragraphs required')
+        check(4 <= len(exps) <= 5, '4–5 explanation paragraphs required')
         if exps:
             for i, item in enumerate(exps):
                 check((item.get('start_frame'), item.get('end_frame')) ==
