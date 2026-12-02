@@ -51,7 +51,7 @@ metadata:
 - [IndexTTS-2-Demo](https://www.modelscope.cn/studios/whj1998/IndexTTS-2-Demo)
 - [IndexTTS-2.5](https://www.modelscope.cn/studios/q39287934/IndexTTS-2.5)
 
-使用`ASSET_ROOT/主播音色.mp3`，默认沿用参考音色自然情绪。当前限制computer use时，只能使用实际可用、已验证的后台接口，不猜测Gradio端点或绕过登录。仅当真实遇到登录要求时请用户登录或提供所需凭据，不将凭据存入Skill/任务文件。无选题时不为验证服务而上传音色生成无关音频。
+使用`ASSET_ROOT/主播音色.mp3`，默认沿用参考音色自然情绪。当前限制computer use时，只能使用实际可用、已验证的后台接口，不猜测Gradio端点或绕过登录。仅当真实遇到登录要求时请用户登录或提供所需凭据，不将凭据存入Skill/任务文件；用户需要自行创建令牌时参见[references/modelscope-token.md](references/modelscope-token.md)。无选题时不为验证服务而上传音色生成无关音频。
 
 ## 版式不变量
 
