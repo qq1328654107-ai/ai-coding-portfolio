@@ -11,13 +11,13 @@
 3. 点击「新建访问令牌」。
 4. 按实际需要填写名称、权限和有效期。配音流程示例中使用的是「仅读权限」；能完成当前调用就够，不要默认申请更大权限。有效期也按需选择，示例截图中为「长期有效」，生产使用建议设置有效期并定期轮换。
 5. 生成后立刻复制令牌并保存到本机凭据位置。页面上的令牌通常以圆点遮挡，右侧有复制和显示图标；离开页面后可能无法再次完整查看，需要时新建令牌而不是找回旧值。
-6. 在本机把它保存为 `ASSET_ROOT/modelscope-token.txt`（示例：`D:\小狐哔哔\skill\modelscope-token.txt`）。只在本机使用，文件权限仅自己可读。
+6. 把令牌保存在 `ASSET_ROOT` 之外的本机凭据目录，例如 `~/.config/xhbb-news-production/modelscope-token.txt`（Windows 示例：`%USERPROFILE%\.config\xhbb-news-production\modelscope-token.txt`）。不要放进 `ASSET_ROOT`：`inspect_assets.py` 会扫描该目录的全部文件，把文件名、大小和 SHA256 写入 `template-inventory.json`。文件权限仅自己可读。
 7. 按 [SKILL.md](../SKILL.md) 中列出的 IndexTTS 网站实际要求填入令牌。先验证一次能否调用，再用于正式生产。
 8. 列表中已有令牌可用「删除令牌」撤销。令牌泄露、账号共享结束或不再使用时，立即删除并新建；不要复用已删除的令牌。
 
 ## 禁止事项
 
 - 不把令牌值复制到 Skill 文件、任务目录、`job.json`、字幕或任何交付物。
-- 不把 `modelscope-token.txt` 放进公开或私有 Git 仓库，也不放进分发的素材压缩包。
+- 不把 `modelscope-token.txt` 放进 `ASSET_ROOT`、任务输出目录、公开或私有 Git 仓库，也不放进分发的素材压缩包。
 - 不把令牌发给其他使用者。每个人用自己的账号创建自己的令牌。
 - 不在截图、录屏或日志中保留完整令牌。分享界面截图前先确认令牌处于遮挡状态。

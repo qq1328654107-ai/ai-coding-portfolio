@@ -1,6 +1,6 @@
 # 小狐哔哔新闻生产 Skill
 
-将真实新闻短讯制作流程整理为可复用的 Codex Skill。完整流程见 [SKILL.md](SKILL.md)，项目背景与验证记录见[作品集案例](../../projects/xhbb-news-production.md)。
+将真实新闻短讯制作流程整理为可复用的 Skill。完整流程见 [SKILL.md](SKILL.md)，项目背景与验证记录见[作品集案例](https://github.com/qq1328654107-ai/ai-coding-portfolio/blob/main/projects/xhbb-news-production.md)。
 
 当前版本为 **1.0.5**。2026-12-02首条试用稿已完成网站配音、可编辑剪映工程及横竖PSD交付，并获用户验收。公开包包含最新流程规则、模板读取、任务初始化及时间表检查；本机试用的工程生成、PSD改写和配音调用脚本尚未封装为公开通用入口。
 
@@ -8,7 +8,7 @@
 
 ## 安装
 
-将本目录复制到个人的 `~/.agents/skills/xhbb-news-production`，或项目的 `.agents/skills/xhbb-news-production`。如已有同名目录，先比较和备份，避免覆盖本地配置。安装后按客户端机制刷新发现；未刷新时可直接让 Codex 读取该目录的 `SKILL.md`。
+Codex 用户复制到个人的 `~/.agents/skills/xhbb-news-production`，或项目的 `.agents/skills/xhbb-news-production`；WorkBuddy 用户复制到 `~/.workbuddy/skills/xhbb-news-production`，或工作区的 `.workbuddy/skills/xhbb-news-production`。如已有同名目录，先比较和备份，避免覆盖本地配置。安装后按客户端机制刷新发现；未刷新时可直接让助手读取该目录的 `SKILL.md`。
 
 可用自然语言提出“小狐哔哔今天的选题是……，先备料，编辑发稿后续做”，也可显式使用 `$xhbb-news-production`。
 
@@ -44,8 +44,7 @@ python scripts/validate_plan.py "任务目录/job.json"
 - `references/production.md`：任务记录结构、分阶段制作与验收细节。
 - `references/local-environment.md`：已验证的模板参数与软件兼容边界。
 - `references/manual-finishing.md`：验收后由用户完成的手动后期与导出步骤。
-- `references/manual-finishing.md`：验收后由用户完成的手动后期与导出步骤。
-- `references/manual-finishing.md`：验收后由用户完成的手动后期与导出步骤。
+- `references/modelscope-token.md`：用户自行创建 ModelScope 访问令牌的步骤与禁止事项。
 - `scripts/`：三个可独立运行的辅助脚本。
 
 公开版本已将本机路径改成配置说明；本机安装版可继续保留自己的路径设置。本目录不包含服务凭据，不提供未经验证的剪映加密草稿写入器。
