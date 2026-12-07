@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | [Ledger](projects/ledger.md) | 云端个人支出管理应用，支持记账、分析、专项管理及数据导出 | 已部署，持续迭代 |
 | [Travel Planner](projects/travel-planner.md) | 多目的地、多日行程规划应用，结合地图、地点检索与跨设备同步 | V3 已完成阶段性交付 |
-| [小狐哔哔新闻生产 Skill](projects/xhbb-news-production.md) | 将每日新闻短讯制作流程整理为可复用 Skill，支持分阶段备料、固定版式与交付检查 | v1.1.6，首条可编辑工程已获用户验收，成片手动收尾 |
+| [小狐哔哔新闻生产 Skill](projects/xhbb-news-production.md) | 将每日新闻短讯制作流程整理为可复用 Skill，支持分阶段备料、固定版式与交付检查 | v1.1.7，首条可编辑工程已获用户验收，成片手动收尾 |
 
 ## 我的开发方法
 
