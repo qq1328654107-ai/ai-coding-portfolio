@@ -1,6 +1,6 @@
 interface:
   display_name: "小狐哔哔新闻生产"
   short_description: "按小狐哔哔固定模板搜集新闻素材、分阶段配音剪辑，交付可编辑剪映工程和横竖PSD"
-  default_prompt: "用 $xhbb-news-production 处理今天的小狐哔哔选题，先备料粗剪，编辑发稿后完成工程和封面。"
+  default_prompt: "用 $xhbb-news-production 处理今天的小狐哔哔选题，先统一存放素材，提交100–120字事实＋观点稿待我确认后再生成配音，完成工程和封面。"
 policy:
   allow_implicit_invocation: true
